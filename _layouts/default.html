@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="{{ site.title | escape }}, website, computing, Imperial College">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title | default: site.title | escape }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap">
+    <link rel="stylesheet" href="/css/default.css">
+    <link rel="stylesheet" href="/css/syntax.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🙃</text></svg>">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
     {% include google_analytics.html %}
-    <meta charset="UTF-8">
-    <meta name="keywords" content="Joon Ho Son, website, computing, Imperial College">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }}</title>
-    <!-- Computer Modern Serif -->
-    <link rel="stylesheet" type="text/css" href="/assets/fonts/Serif/cmun-serif.css">
-    <link rel="stylesheet" type="text/css" href="/css/default.css">
-    <link rel="stylesheet" type="text/css" href="/css/syntax.css">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🙃</text></svg>">
   </head>
   <body>
     <header>
-      <p id="heading" ><b><a href="/">Joon-Ho Son</a></b></p>
-      <hr width="80%">
+      {% if page.url == "/" %}
+        <h1>{{ site.title | escape }}</h1>
+      {% else %}
+        <a href="/">{{ site.title | escape }}</a>
+      {% endif %}
     </header>
-
-        {{ content }}
-
+    <main>
+      {{ content }}
+    </main>
   </body>
 </html>
