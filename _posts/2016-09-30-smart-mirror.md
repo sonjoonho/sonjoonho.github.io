@@ -2,6 +2,7 @@
 layout: post
 title: Smart Mirror
 categories: Projects
+published: false
 redirect_from: "/smart-mirror"
 ---
 

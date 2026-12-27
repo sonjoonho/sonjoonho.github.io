@@ -2,6 +2,7 @@
 layout: post
 title: Poisonous Mushroom Classification
 categories: Projects
+published: false
 redirect_from: "/mushrooms"
 ---
 
